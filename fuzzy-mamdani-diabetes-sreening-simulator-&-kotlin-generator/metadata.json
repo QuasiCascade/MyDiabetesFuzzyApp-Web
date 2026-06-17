@@ -1,0 +1,6 @@
+{
+  "name": "Fuzzy Mamdani Diabetes Sreening Simulator & Kotlin Generator",
+  "description": "Interactive Fuzzy Mamdani Mamdani logic simulator for diabetes risk screening and production-ready Kotlin code generator for MVVM Jetpack Compose Android apps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
